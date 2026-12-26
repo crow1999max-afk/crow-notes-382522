@@ -42,7 +42,7 @@ object CrowDesign {
                 "com.google.android.gms.fonts",
                 "com.google.android.gms",
                 "name=Cairo&weight=400&italic=0",
-                R.array.com_google_android_gms_fonts_certs)
+                intArrayOf(R.string.certificate_hash_1).toTypedArray())
             FontsContractCompat.requestFont(context, request,
                 object : FontsContractCompat.FontRequestCallback() {
                     override fun onTypefaceRetrieved(
