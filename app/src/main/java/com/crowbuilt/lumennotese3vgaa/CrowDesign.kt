@@ -42,7 +42,7 @@ object CrowDesign {
                 "com.google.android.gms.fonts",
                 "com.google.android.gms",
                 "name=Cairo&weight=400&italic=0",
-                intArrayOf(android.R.attr.fontFamily, android.R.attr.fontVariationSettings))
+                emptyList<List<byte[]>>())
             FontsContractCompat.requestFont(context, request,
                 object : FontsContractCompat.FontRequestCallback() {
                     override fun onTypefaceRetrieved(
