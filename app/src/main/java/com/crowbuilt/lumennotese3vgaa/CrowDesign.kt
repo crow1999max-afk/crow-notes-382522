@@ -42,7 +42,8 @@ object CrowDesign {
                 "com.google.android.gms.fonts",
                 "com.google.android.gms",
                 "name=Cairo&weight=400&italic=0",
-                emptyList(), emptyArray())
+                androidx.core.R.array
+                    .com_google_android_gms_fonts_certs)
             FontsContractCompat.requestFont(context, request,
                 object : FontsContractCompat.FontRequestCallback() {
                     override fun onTypefaceRetrieved(
@@ -209,7 +210,7 @@ object CrowDesign {
             setStroke(2, if (active) gold
                 else Color.rgb(90, 48, 62)) }
     fun art(seed: Int): GradientDrawable {
-        val palettes = listOf(
+        val palettes = arrayOf(
             intArrayOf(Color.rgb(94,10,28), accent),
             intArrayOf(Color.rgb(20,40,80), Color.rgb(40,140,220)),
             intArrayOf(Color.rgb(60,30,110), Color.rgb(160,90,255)),
