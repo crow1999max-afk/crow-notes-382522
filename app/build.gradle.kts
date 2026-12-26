@@ -1,9 +1,9 @@
 plugins { id("com.android.application"); id("org.jetbrains.kotlin.android") }
 android {
-    namespace = "com.crowbuilt.app"
+    namespace = "com.crowbuilt.lumennotese3vgaa"
     compileSdk = 35
     defaultConfig {
-        applicationId = "com.crowbuilt.app"
+        applicationId = "com.crowbuilt.lumennotese3vgaa"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
