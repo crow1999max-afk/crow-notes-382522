@@ -209,7 +209,7 @@ object CrowDesign {
             setStroke(2, if (active) gold
                 else Color.rgb(90, 48, 62)) }
     fun art(seed: Int): GradientDrawable {
-        val palettes = arrayOf(
+        val palettes = listOf(
             intArrayOf(Color.rgb(94,10,28), accent),
             intArrayOf(Color.rgb(20,40,80), Color.rgb(40,140,220)),
             intArrayOf(Color.rgb(60,30,110), Color.rgb(160,90,255)),
